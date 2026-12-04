@@ -24,7 +24,7 @@ esp-backtrace = { version = "0.20", features = [
     "println",
 ] }
 esp-hal = { version = "1.2.2", features = ["esp32s3", "unstable"] }
-esp-hal-smartled = { version = "0.18.0", features = ["esp32s3"] }
+esp-hal-smartled = "0.18.0"
 smart-leds = "0.4"
 esp-storage = { version = "0.10", features = ["embedded-storage", "esp32s3"] }
 esp-alloc = { version = "0.11" }
