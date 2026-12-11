@@ -25,6 +25,11 @@ For information, i used examples of the libraries and merge all the examples in 
 ![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/e57600317be44bef8a320cb266dc5060c91fbd37/screenshots/front.png)
 ![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/e57600317be44bef8a320cb266dc5060c91fbd37/screenshots/back.png)
 
+# Final Build
+This is what it should look like after folowing all the steps and done it correctly :
+
+![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/eb0c8359c7002d7be5e5050466606cf60f2af794/images/IMG_20261123_193150.jpg)
+
 # Requirements
 The required components are down below :
 
