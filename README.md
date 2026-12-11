@@ -1,7 +1,7 @@
 # Description
 The MacroPad is a general use macro keypad, designed for ECAD, CAD, Photoshop, Blender and many other professionnal softwares. Its purpose is to make multiple combinations within one click, so shortcuts (ex : CTRL + ALT + SHIFT or simply write lots of words). It will be working on both BLE and USB HID.
 
-![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/56c82cb52961fdbd2fd40449b1ed63050475df9e/screenshots/rendered.png)
+![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/ace0bef532782ad020c5d71bb57d8b157f36c82c/images/render.webp)
 
 # Why i made this ?
 
