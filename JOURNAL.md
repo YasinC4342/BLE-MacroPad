@@ -3,7 +3,7 @@ title: "BLE-MacroPad"
 github: "https://github.com/YasinC4342/BLE-MacroPad"
 description: "A custom Bluetooth macro keypad for CAD, ECAD, and professional software."
 created_at: "2026-10-17"
-total_time: "13h 6m"
+total_time: "18h 6m"
 ---
 
 # BLE-MacroPad — Project Journal
@@ -72,3 +72,19 @@ After realising that the project exceeds the max amount of 50$, I updated the BO
 ![](https://fabricate.hackclub-assets.com/ecc57f962e896c3642ff75d8953a6806cb7992cbc8b28fc86dc7ddbdbcfe4220/image-png/cart-1.png)
 
 **Total time spent: 4h 48m**
+
+# December 11, 2026: Building / Assembling the MacroPad
+<!-- fabricate:entry 5917 -->
+
+So i first tested the pcb electricity flow, after that, i checked if the voltage regulator was working... SUCCESS !! It showed 3.3v on my multimeter, at normal working temp and i was happy, but not so fast. That was the beginning, the real challenge was the voltage stabilisation and USB Serial communication/BLE on my PC. So i wrote an arduino C++ code to see if the ESP32 was working on Serial USB and BLE, and success again. And so i tested the USB-C to USB-C (CC resistors), the oled display, then Boot button, reset switch, MX switches and rotary encoder... all works perfectly ! it is compatible with PC, Phone and even SOME consoles like PS5. My first thought after getting it worked, i noticed that it doesn't turn off completely since 5V powered components aren't logically in the same 3V3 Rail, and also pullup resistor too... so i would have to do a few changes on my circuit + might wanna add a battery for portability and ergonomy and so for BT to not be useless.
+
+**Images :**
+
+![](https://fabricate.hackclub-assets.com/5ba807eb11be42b9dca042c48f83df10016dc878ee17feb4b2fce95848ef7d2e/image-jpeg/IMG_20261107_163612.jpg)
+![](https://fabricate.hackclub-assets.com/49be9d7d42d7adf743b5f8ffa9e7b657eaad100721b4274def22d3d46d301201/image-jpeg/IMG_20261108_123456.jpg)
+![](https://fabricate.hackclub-assets.com/45818b0a397106c736f536bb0ec72e328f76e1cb6b123ffd853054b66f8363fc/image-jpeg/IMG_20261111_172544.jpg)
+![](https://fabricate.hackclub-assets.com/1f4fce92572af51aa5260e4bdc93f8474d493b886ec16369cd566ac20a124bcb/image-jpeg/IMG_20261123_193150.jpg)
+![](https://fabricate.hackclub-assets.com/0b95184b7eb3a606a98e1c5b3a74eea37c857cb74ecfd3731d655b15af1f3186/image-jpeg/IMG_20261123_193333.jpg)
+![](https://fabricate.hackclub-assets.com/9a4a43c4a2376bb45a03ea7e3203d50f943fbf7fa9147304da7e99b29f307098/image-jpeg/IMG_20261123_193345.jpg)
+
+**Total time spent: 5h**
