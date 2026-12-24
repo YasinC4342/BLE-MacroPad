@@ -22,7 +22,7 @@ For information, i used examples of the libraries and merge all the examples in 
 - A rotary encoder for controling volume with ease, for example.
 
 ![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/e4277bfc1b626efe080e17bea29c4abbc86e7139/screenshots/cad.png)
-![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/e4277bfc1b626efe080e17bea29c4abbc86e7139/screenshots/pcb.png)
+![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/52163c05e75884d1c9aca03fcda3f43f5262b479/screenshots/pcb.png)
 ![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/e57600317be44bef8a320cb266dc5060c91fbd37/screenshots/front.png)
 ![image alt](https://github.com/YasinC4342/BLE-MacroPad/blob/e57600317be44bef8a320cb266dc5060c91fbd37/screenshots/back.png)
 
